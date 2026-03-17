@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>VK</title></head>
+<body style="font-family:Arial;padding:40px">
+<h2>VK Token</h2>
+<div id="r">...</div>
+<script>
+var h=location.hash.substring(1);
+if(h){var t=new URLSearchParams(h).get("access_token");
+document.getElementById("r").innerHTML=t?"<textarea rows=4 cols=60>"+t+"</textarea><br>Copy this!":"No token"}
+</script></body></html>
